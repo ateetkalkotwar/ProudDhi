@@ -1,0 +1,409 @@
+/*==================================================
+            PROUDDHI RESPONSIVE CSS
+==================================================*/
+
+/*==================================================
+            LARGE LAPTOPS
+==================================================*/
+
+@media (max-width:1400px){
+
+    .container{
+
+        width:min(1100px,92%);
+
+    }
+
+    .hero-content h1{
+
+        font-size:68px;
+
+    }
+
+}
+
+/*==================================================
+            LAPTOPS
+==================================================*/
+
+@media (max-width:1200px){
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        gap:60px;
+
+    }
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}
+
+/*==================================================
+            TABLETS
+==================================================*/
+
+@media (max-width:992px){
+
+    .header{
+
+        padding:0 10px;
+
+    }
+
+    .navbar{
+
+        height:80px;
+
+    }
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:58px;
+
+    }
+
+    .section{
+
+        padding:90px 0;
+
+    }
+
+    .section-header h2{
+
+        font-size:42px;
+
+    }
+
+    .hero-card{
+
+        width:420px;
+
+        height:420px;
+
+    }
+
+    .cta-box{
+
+        padding:60px 40px;
+
+    }
+
+    .cta-box h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+/*==================================================
+            MOBILE
+==================================================*/
+
+@media (max-width:768px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .logo img{
+
+        width:50px;
+
+        height:50px;
+
+    }
+
+    .logo-text h2{
+
+        font-size:28px;
+
+    }
+
+    .logo-text small{
+
+        display:none;
+
+    }
+
+    .contact-btn{
+
+        display:none;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+        padding-top:130px;
+
+        padding-bottom:80px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:46px;
+
+    }
+
+    .hero-content p{
+
+        font-size:17px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .hero-stats{
+
+        flex-direction:column;
+
+        gap:25px;
+
+    }
+
+    .hero-card{
+
+        width:100%;
+
+        height:350px;
+
+    }
+
+    .section-header h2{
+
+        font-size:36px;
+
+    }
+
+    .about-content h2{
+
+        font-size:40px;
+
+    }
+
+    .about-content blockquote{
+
+        font-size:22px;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .solutions-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .tech-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .footer ul{
+
+        align-items:center;
+
+    }
+
+}
+
+/*==================================================
+            SMALL MOBILE
+==================================================*/
+
+@media (max-width:576px){
+
+    .hero-content h1{
+
+        font-size:38px;
+
+        line-height:1.2;
+
+    }
+
+    .section{
+
+        padding:70px 0;
+
+    }
+
+    .section-header h2{
+
+        font-size:30px;
+
+    }
+
+    .hero-card{
+
+        height:300px;
+
+    }
+
+    .solution-card{
+
+        padding:28px;
+
+    }
+
+    .project-content{
+
+        padding:24px;
+
+    }
+
+    .contact-form{
+
+        padding:30px 20px;
+
+    }
+
+    .cta-box{
+
+        padding:40px 25px;
+
+    }
+
+    .cta-box h2{
+
+        font-size:32px;
+
+    }
+
+    .footer{
+
+        padding-top:60px;
+
+    }
+
+}
+
+/*==================================================
+            EXTRA SMALL DEVICES
+==================================================*/
+
+@media (max-width:400px){
+
+    .hero-content h1{
+
+        font-size:32px;
+
+    }
+
+    .hero-content p{
+
+        font-size:16px;
+
+    }
+
+    .section-header h2{
+
+        font-size:26px;
+
+    }
+
+    .hero-card{
+
+        height:250px;
+
+    }
+
+    .tech-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*==================================================
+            END OF RESPONSIVE.CSS
+==================================================*/

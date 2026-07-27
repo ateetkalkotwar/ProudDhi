@@ -1,0 +1,325 @@
+/*==================================================
+            PROUDDHI ANIMATIONS
+==================================================*/
+
+/* Smooth Fade Up */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+/* Fade In */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* Floating */
+
+@keyframes floating{
+
+    0%{
+
+        transform:
+        translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+        translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+/* Rotate */
+
+@keyframes rotateSlow{
+
+    from{
+
+        transform:
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+        rotate(360deg);
+
+    }
+
+}
+
+/* Glow */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:
+        0 0 0 rgba(59,130,246,.3);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 40px rgba(59,130,246,.45);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 0 rgba(59,130,246,.3);
+
+    }
+
+}
+
+/* Scroll Mouse */
+
+@keyframes mouse{
+
+    0%{
+
+        top:8px;
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        top:20px;
+
+        opacity:.3;
+
+    }
+
+    100%{
+
+        top:8px;
+
+        opacity:1;
+
+    }
+
+}
+
+/* Background Blob */
+
+@keyframes blob{
+
+    0%{
+
+        transform:
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        scale(1.2);
+
+    }
+
+    100%{
+
+        transform:
+        scale(1);
+
+    }
+
+}
+
+/*==================================
+        APPLY
+==================================*/
+
+.hero-content{
+
+    animation:
+    fadeUp
+    1s ease;
+
+}
+
+.hero-image{
+
+    animation:
+    fadeIn
+    1.4s ease;
+
+}
+
+.hero-card{
+
+    animation:
+    floating
+    6s ease-in-out infinite;
+
+}
+
+.hero-card:hover{
+
+    animation:
+    glow
+    2s infinite;
+
+}
+
+.scroll-indicator span::before{
+
+    animation:
+    mouse
+    1.8s infinite;
+
+}
+
+.bg-gradient-1{
+
+    animation:
+    blob
+    12s infinite;
+
+}
+
+.bg-gradient-2{
+
+    animation:
+    blob
+    15s infinite reverse;
+
+}
+
+.solution-card{
+
+    animation:
+    fadeUp
+    .8s ease;
+
+}
+
+.solution-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.02);
+
+}
+
+.why-card{
+
+    animation:
+    fadeUp
+    .8s ease;
+
+}
+
+.project-card{
+
+    animation:
+    fadeUp
+    .8s ease;
+
+}
+
+.project-card img{
+
+    transition:
+    .6s;
+
+}
+
+.project-card:hover img{
+
+    transform:
+    scale(1.08);
+
+}
+
+.tech-grid span{
+
+    transition:
+    .3s;
+
+}
+
+.tech-grid span:hover{
+
+    transform:
+    translateY(-6px)
+    scale(1.04);
+
+}
+
+.btn{
+
+    transition:
+    .35s;
+
+}
+
+.btn:hover{
+
+    transform:
+    translateY(-3px);
+
+}
+
+.footer li{
+
+    transition:
+    .3s;
+
+}
+
+.footer li:hover{
+
+    transform:
+    translateX(5px);
+
+}
