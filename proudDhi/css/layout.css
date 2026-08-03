@@ -1,0 +1,44 @@
+/* Container */
+
+.container{
+
+    width:100%;
+    max-width:1320px;
+    margin:auto;
+    padding:0 20px;
+
+}
+
+/* Common section spacing */
+
+section{
+
+    position:relative;
+
+}
+
+/* Common section header */
+
+.section-header{
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.section-header h2{
+
+    margin-bottom:20px;
+
+}
+
+.section-header p{
+
+    max-width:650px;
+
+    margin:auto;
+
+}

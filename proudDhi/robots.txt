@@ -1,0 +1,13 @@
+# ==========================================
+# ProudDhi Robots File
+# ==========================================
+
+User-agent: *
+
+Allow: /
+
+# Private folders (only if they exist)
+Disallow: /private/
+Disallow: /temp/
+
+Sitemap: https://prouddhi.netlify.app/sitemap.xml

@@ -95,9 +95,49 @@
 
     }
 
-    .nav-links{
+    .nav-toggle{
+
+        display:flex;
+
+    }
+
+    .nav-actions{
 
         display:none;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:80px;
+
+        left:0;
+
+        width:100%;
+
+        background:rgba(8,17,32,.98);
+
+        backdrop-filter:blur(20px);
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:28px;
+
+        padding:35px 0;
+
+        border-bottom:1px solid rgba(255,255,255,.08);
+
+        display:none;
+
+    }
+
+    .nav-links.active{
+
+        display:flex;
 
     }
 
@@ -145,13 +185,270 @@
 
     }
 
+    .who-grid{
+
+    grid-template-columns:1fr;
+
 }
+
+.company-highlights{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.story-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.mission-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.values-grid{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.process-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.expertise-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.cta-card{
+
+    padding:60px 40px;
+
+}
+
+.cta-card h2{
+
+    font-size:42px;
+
+}
+
+/* ==================================================
+                        SERVICES
+    ================================================== */
+
+    .services-hero-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-content p{
+
+        margin-inline:auto;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-image{
+
+        height:420px;
+
+    }
+
+    .trust-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+    }
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .service-layout{
+
+    grid-template-columns:1fr;
+
+    gap:60px;
+
+}
+
+.service-content{
+
+    text-align:center;
+
+}
+
+.service-features{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.tech-tags{
+
+    justify-content:center;
+
+}
+
+.browser-window{
+
+    inset:25px;
+
+}
+
+.stats-row{
+
+    grid-template-columns:1fr;
+
+}
+
+.reverse{
+
+    direction:ltr;
+
+}
+
+.ai-preview{
+
+    height:420px;
+
+}
+
+.software-preview{
+
+    height:420px;
+
+}
+
+.workspace-window{
+
+    inset:25px;
+
+}
+
+.automation-preview{
+
+    height:420px;
+
+}
+
+.chat-window{
+
+    width:280px;
+
+}
+
+
+/* Industries */
+
+.industries-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.process-timeline{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.timeline-line{
+
+    display:none;
+
+}
+
+.stack-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+
+
+
+
+}
+
+
 
 /*==================================================
             MOBILE
 ==================================================*/
 
 @media (max-width:768px){
+
+    .cta-card{
+
+        padding:50px 24px;
+
+    }
+
+    .cta-card h2{
+
+        font-size:32px;
+
+    }
+
+    .cta-card p{
+
+        font-size:16px;
+
+    }
+
+    .cta-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .cta-buttons .btn{
+
+        width:100%;
+
+        max-width:320px;
+
+    }
+
+    .tech-category h3{
+
+        font-size:22px;
+
+    }
+
+    .tech-tags{
+
+        gap:10px;
+
+    }
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+    }
 
     .container{
 
@@ -257,7 +554,9 @@
 
     .projects-grid{
 
-        grid-template-columns:1fr;
+        flex-direction:column;
+
+        align-items:center;
 
     }
 
@@ -275,8 +574,7 @@
 
     .tech-grid{
 
-        grid-template-columns:
-        repeat(2,1fr);
+        justify-content:center;
 
     }
 
@@ -294,7 +592,310 @@
 
     }
 
+    .mission-card{
+
+        padding:36px 28px;
+
+    }
+
+    .mission-card h3{
+
+        font-size:26px;
+
+    }
+
+    .company-highlights{
+
+    grid-template-columns:1fr;
+
 }
+
+.who-content h3{
+
+    font-size:28px;
+
+}
+
+.story-content h2{
+
+    font-size:36px;
+
+}
+
+.values-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.value-card{
+
+    padding:32px 24px;
+
+}
+
+.value-card h3{
+
+    font-size:24px;
+
+}
+
+
+ /* SERVICES */
+
+    .services-hero{
+
+        padding:140px 0 80px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:42px;
+
+    }
+
+    .hero-content p{
+
+        font-size:18px;
+
+    }
+
+    .hero-image{
+
+        height:300px;
+
+    }
+
+    .trust-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .service-preview{
+
+    height:380px;
+
+}
+
+.service-content h2{
+
+    font-size:38px;
+
+}
+
+.service-features{
+
+    grid-template-columns:1fr;
+
+}
+
+.browser-window{
+
+    inset:18px;
+
+}
+
+.browser-address{
+
+    display:none;
+
+}
+
+.dashboard-body{
+
+    grid-template-columns:60px 1fr;
+
+}
+
+.dashboard-content{
+
+    padding:18px;
+
+}
+
+.floating-card{
+
+    font-size:13px;
+
+    padding:10px 16px;
+
+}
+
+.ai-preview{
+
+    height:320px;
+
+}
+
+.ai-core{
+
+    width:130px;
+
+    height:130px;
+
+}
+
+.ai-chip{
+
+    width:90px;
+
+    height:90px;
+
+    font-size:28px;
+
+}
+
+.orbit3{
+
+    display:none;
+
+}
+
+.software-preview{
+
+    height:320px;
+
+}
+
+.workspace-window{
+
+    inset:18px;
+
+}
+
+.workspace-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.workspace-sidebar{
+
+    padding:18px 12px;
+
+}
+
+.floating-db,
+
+.floating-api2{
+
+    font-size:13px;
+
+    padding:10px 16px;
+
+}
+
+.automation-preview{
+
+    height:340px;
+
+}
+
+.chat-window{
+
+    width:220px;
+
+    left:20px;
+
+    top:20px;
+
+}
+
+.chat-header{
+
+    padding:14px;
+
+}
+
+.chat-body{
+
+    padding:16px;
+
+}
+
+.automation-node{
+
+    font-size:12px;
+
+    padding:10px 14px;
+
+}
+
+
+.industries-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.process-timeline{
+
+    grid-template-columns:1fr;
+
+}
+
+.process-step{
+
+    text-align:left;
+
+}
+
+.step-number{
+
+    margin:0 0 20px;
+
+}
+
+.stack-category{
+
+    padding:30px;
+
+}
+
+.stack-category h3{
+
+    font-size:24px;
+
+}
+
+.stack-tags{
+
+    gap:10px;
+
+}
+
+.stack-tags span{
+
+    padding:10px 16px;
+
+}
+
+.faq-question{
+
+    font-size:18px;
+
+    padding:22px;
+
+}
+
+.faq-answer p{
+
+    padding:0 22px 24px;
+
+}
+
+.nav-links.active{
+
+        display:flex;
+
+    }
+
+
+}
+
+
 
 /*==================================================
             SMALL MOBILE
@@ -403,6 +1004,10 @@
     }
 
 }
+
+
+
+
 
 /*==================================================
             END OF RESPONSIVE.CSS

@@ -1,0 +1,29 @@
+{
+    "name": "ProudDhi",
+    "short_name": "ProudDhi",
+    "description": "ProudDhi is a software development company specializing in premium websites, custom software, SaaS platforms, AI solutions and digital transformation.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#081120",
+    "theme_color": "#0F172A",
+    "orientation": "portrait-primary",
+    "lang": "en",
+    "categories": [
+        "business",
+        "technology",
+        "software"
+    ],
+    "icons": [
+        {
+            "src": "/images/favicon/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/favicon/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

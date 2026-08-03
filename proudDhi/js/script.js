@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     initStickyHeader();
     initSmoothScroll();
     initActiveNavigation();
+    initMobileNavigation();
     initScrollReveal();
     initBackToTop();
 
@@ -122,6 +123,50 @@ function initActiveNavigation(){
                 link.classList.add("active");
 
             }
+
+        });
+
+    });
+
+}
+
+/*==================================================
+            MOBILE NAVIGATION
+==================================================*/
+
+function initMobileNavigation(){
+
+    const toggle =
+    document.querySelector(".nav-toggle");
+
+    const nav =
+    document.querySelector(".nav-links");
+
+    if(!toggle || !nav) return;
+
+    toggle.addEventListener("click",()=>{
+
+        nav.classList.toggle("active");
+
+        toggle.setAttribute(
+            "aria-expanded",
+            nav.classList.contains("active")
+        );
+
+    });
+
+    document
+    .querySelectorAll(".nav-links a")
+    .forEach(link=>{
+
+        link.addEventListener("click",()=>{
+
+            nav.classList.remove("active");
+
+            toggle.setAttribute(
+                "aria-expanded",
+                "false"
+            );
 
         });
 
